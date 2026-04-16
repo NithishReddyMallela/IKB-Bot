@@ -1,0 +1,5 @@
+Title: Company Holiday Calendar
+
+The organization observes 10 fixed public holidays each year, including New Year’s Day, Independence Day, and Republic Day. In addition, employees may choose up to 3 optional holidays from a predefined list.
+
+The official holiday calendar is published at the beginning of each calendar year.

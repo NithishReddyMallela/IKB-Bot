@@ -1,0 +1,5 @@
+Title: Working Hours & Attendance
+
+Standard working hours are from 9:30 AM to 6:30 PM, Monday to Friday. Employees are expected to log at least 8 hours of productive work time each day.
+
+Late arrivals beyond three instances per month may be flagged for review.

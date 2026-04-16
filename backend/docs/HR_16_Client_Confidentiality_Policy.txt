@@ -1,0 +1,5 @@
+Title: Confidential Information Handling
+
+All client information must be treated as confidential. Sharing client data externally without authorization is strictly prohibited. Employees must sign a Non‑Disclosure Agreement (NDA) upon joining.
+
+Breach of confidentiality may result in termination.
